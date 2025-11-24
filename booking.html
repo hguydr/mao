@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Онлайн запись - MAO</title>
+    <link rel="stylesheet" href="booking.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="booking-container">
+        <!-- Header -->
+        <header class="booking-header">
+            <a href="index.html" class="back-button">
+                <i class="fas fa-arrow-left"></i>
+                На главную
+            </a>
+            <div class="header-title">
+                <h1>Онлайн запись</h1>
+                <p>Выберите услугу, мастера и удобное время</p>
+            </div>
+        </header>
+
+        <!-- Booking Steps -->
+        <div class="booking-steps">
+            <div class="step active" data-step="1">
+                <div class="step-number">1</div>
+                <span>Услуга</span>
+            </div>
+            <div class="step" data-step="2">
+                <div class="step-number">2</div>
+                <span>Салон</span>
+            </div>
+            <div class="step" data-step="3">
+                <div class="step-number">3</div>
+                <span>Мастер</span>
+            </div>
+            <div class="step" data-step="4">
+                <div class="step-number">4</div>
+                <span>Время</span>
+            </div>
+            <div class="step" data-step="5">
+                <div class="step-number">5</div>
+                <span>Данные</span>
+            </div>
+        </div>
+
+        <!-- Booking Form -->
+        <form class="booking-form" id="bookingForm">
+            <!-- Step 1: Service Selection -->
+            <div class="form-step active" data-step="1">
+                <h2>Выберите услугу</h2>
+                <div class="services-grid">
+                    <div class="service-option" data-service="hair-cut">
+                        <div class="service-icon">
+                            <i class="fas fa-cut"></i>
+                        </div>
+                        <h3>Стрижка</h3>
+                        <p>Мужская, женская, детская стрижка</p>
+                        <span class="price">3500₽</span>
+                    </div>
+                    
+                    <div class="service-option" data-service="hair-color">
+                        <div class="service-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Окрашивание</h3>
+                        <p>Тонирование, мелирование, блондирование</p>
+                        <span class="price">6500₽</span>
+                    </div>
+                    
+                    <div class="service-option" data-service="manicure">
+                        <div class="service-icon">
+                            <i class="fas fa-hand-sparkles"></i>
+                        </div>
+                        <h3>Маникюр</h3>
+                        <p>Аппаратный, комбинированный, покрытие</p>
+                        <span class="price">4000₽</span>
+                    </div>
+                    
+                    <div class="service-option" data-service="pedicure">
+                        <div class="service-icon">
+                            <i class="fas fa-shoe-prints"></i>
+                        </div>
+                        <h3>Педикюр</h3>
+                        <p>Аппаратный, классический, спа</p>
+                        <span class="price">5000₽</span>
+                    </div>
+
+                    <div class="service-option" data-service="cosmetology">
+                        <div class="service-icon">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <h3>Чистка лица</h3>
+                        <p>Механическая, ультразвуковая, атравматичная</p>
+                        <span class="price">6500₽</span>
+                    </div>
+                    
+                    <div class="service-option" data-service="makeup">
+                        <div class="service-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Визаж</h3>
+                        <p>Дневной, вечерний, свадебный макияж</p>
+                        <span class="price">8000₽</span>
+                    </div>
+                </div>
+                <div class="step-buttons">
+                    <button type="button" class="btn-next" onclick="nextStep(2)">Далее</button>
+                </div>
+            </div>
+
+            <!-- Step 2: Salon Selection -->
+            <div class="form-step" data-step="2">
+                <h2>Выберите салон</h2>
+                <div class="salons-grid">
+                    <div class="salon-option active" data-salon="tverskaya">
+                        <div class="salon-image">
+                            <div class="image-placeholder"></div>
+                            <div class="salon-badge">Рекомендуем</div>
+                        </div>
+                        <div class="salon-info">
+                            <h3>MAO Тверская</h3>
+                            <p><i class="fas fa-map-marker-alt"></i> ул. Тверская, 15</p>
+                            <p><i class="fas fa-clock"></i> 9:00-21:00 (ежедневно)</p>
+                            <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                            <div class="salon-features">
+                                <span>Парковка</span>
+                                <span>Wi-Fi</span>
+                                <span>Кофе-бар</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="salon-option" data-salon="arbat">
+                        <div class="salon-image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="salon-info">
+                            <h3>MAO Арбат</h3>
+                            <p><i class="fas fa-map-marker-alt"></i> ул. Арбат, 25</p>
+                            <p><i class="fas fa-clock"></i> 9:00-21:00 (ежедневно)</p>
+                            <p><i class="fas fa-phone"></i> +7 (495) 123-45-68</p>
+                            <div class="salon-features">
+                                <span>Метро</span>
+                                <span>Wi-Fi</span>
+                                <span>Терраса</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="step-buttons">
+                    <button type="button" class="btn-prev" onclick="prevStep(1)">Назад</button>
+                    <button type="button" class="btn-next" onclick="nextStep(3)">Далее</button>
+                </div>
+            </div>
+
+            <!-- Step 3: Master Selection -->
+            <div class="form-step" data-step="3">
+                <h2>Выберите мастера</h2>
+                <div class="masters-selection">
+                    <div class="master-option active" data-master="anna">
+                        <div class="master-avatar">
+                            <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZjhkN2RhIi8+PC9zdmc+" alt="Анна">
+                        </div>
+                        <div class="master-info">
+                            <h3>Анна Петрова</h3>
+                            <p class="master-specialty">Топ-стилист</p>
+                            <p class="master-experience">Опыт: 8 лет</p>
+                            <div class="master-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>4.9 (127 отзывов)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="master-option" data-master="irina">
+                        <div class="master-avatar">
+                            <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZjhkN2RhIi8+PC9zdmc+" alt="Ирина">
+                        </div>
+                        <div class="master-info">
+                            <h3>Ирина Смирнова</h3>
+                            <p class="master-specialty">Косметолог</p>
+                            <p class="master-experience">Опыт: 6 лет</p>
+                            <div class="master-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>4.7 (89 отзывов)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="master-option" data-master="maria">
+                        <div class="master-avatar">
+                            <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZjhkN2RhIi8+PC9zdmc+" alt="Мария">
+                        </div>
+                        <div class="master-info">
+                            <h3>Мария Иванова</h3>
+                            <p class="master-specialty">Мастер маникюра</p>
+                            <p class="master-experience">Опыт: 5 лет</p>
+                            <div class="master-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>5.0 (156 отзывов)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="step-buttons">
+                    <button type="button" class="btn-prev" onclick="prevStep(2)">Назад</button>
+                    <button type="button" class="btn-next" onclick="nextStep(4)">Далее</button>
+                </div>
+            </div>
+
+            <!-- Step 4: Time Selection -->
+            <div class="form-step" data-step="4">
+                <h2>Выберите дату и время</h2>
+                <div class="time-selection">
+                    <div class="date-picker">
+                        <h3>Дата</h3>
+                        <div class="date-grid" id="dateGrid">
+                            <!-- Dates will be populated by JavaScript -->
+                        </div>
+                    </div>
+                    <div class="time-picker">
+                        <h3>Время</h3>
+                        <div class="time-slots" id="timeSlots">
+                            <!-- Time slots will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+                <div class="step-buttons">
+                    <button type="button" class="btn-prev" onclick="prevStep(3)">Назад</button>
+                    <button type="button" class="btn-next" onclick="nextStep(5)">Далее</button>
+                </div>
+            </div>
+
+            <!-- Step 5: Client Data -->
+            <div class="form-step" data-step="5">
+                <h2>Ваши данные</h2>
+                <div class="client-form">
+                    <div class="form-group">
+                        <label for="clientName">Имя и фамилия *</label>
+                        <input type="text" id="clientName" name="clientName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="clientPhone">Телефон *</label>
+                        <input type="tel" id="clientPhone" name="clientPhone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="clientEmail">Email</label>
+                        <input type="email" id="clientEmail" name="clientEmail">
+                    </div>
+                    <div class="form-group">
+                        <label for="clientComment">Комментарий к записи</label>
+                        <textarea id="clientComment" name="clientComment" rows="3" placeholder="Ваши пожелания..."></textarea>
+                    </div>
+                </div>
+
+                <!-- Booking Summary -->
+                <div class="booking-summary">
+                    <h3>Ваша запись</h3>
+                    <div class="summary-item">
+                        <span>Услуга:</span>
+                        <span id="summary-service">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Салон:</span>
+                        <span id="summary-salon">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Мастер:</span>
+                        <span id="summary-master">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Дата и время:</span>
+                        <span id="summary-time">-</span>
+                    </div>
+                    <div class="summary-total">
+                        <span>Стоимость:</span>
+                        <span id="summary-price">-</span>
+                    </div>
+                </div>
+
+                <div class="step-buttons">
+                    <button type="button" class="btn-prev" onclick="prevStep(4)">Назад</button>
+                    <button type="submit" class="btn-submit">Записаться</button>
+                </div>
+            </div>
+        </form>
+
+        <!-- Success Modal -->
+        <div class="success-modal" id="successModal">
+            <div class="modal-content">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h2>Запись успешно создана!</h2>
+                <p>Мы отправили подтверждение на ваш email</p>
+                <div class="modal-buttons">
+                    <a href="index.html" class="btn-home">На главную</a>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+  <script src="booking.js"></script>
+</body>
+</html>

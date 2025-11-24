@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги - MAO</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .services-hero {
+            background: linear-gradient(135deg, var(--light-color) 0%, var(--primary-color) 100%);
+            padding: 120px 0 80px;
+            text-align: center;
+        }
+        
+        .services-detailed {
+            padding: 5rem 0;
+        }
+        
+        .service-category {
+            margin-bottom: 4rem;
+        }
+        
+        .category-title {
+            font-size: 2rem;
+            color: var(--secondary-color);
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+        }
+        
+        .category-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--accent-color);
+        }
+        
+        .service-details-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+        
+        .service-detail-card {
+            background: var(--light-color);
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .service-detail-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .service-header {
+            display: flex;
+            justify-content: between;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+        }
+        
+        .service-name {
+            flex: 1;
+        }
+        
+        .service-name h3 {
+            color: var(--secondary-color);
+            margin-bottom: 0.5rem;
+        }
+        
+        .service-duration {
+            color: var(--text-color);
+            font-size: 0.9rem;
+        }
+        
+        .service-price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent-color);
+        }
+        
+        .service-description {
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+        
+        .service-features {
+            margin-bottom: 1.5rem;
+        }
+        
+        .feature-list {
+            list-style: none;
+        }
+        
+        .feature-list li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid var(--primary-color);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .feature-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .feature-list i {
+            color: var(--accent-color);
+        }
+        
+        .book-service-btn {
+            width: 100%;
+            background: var(--accent-color);
+            color: var(--light-color);
+            border: none;
+            padding: 1rem;
+            border-radius: 10px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .book-service-btn:hover {
+            background: var(--primary-color);
+            color: var(--text-color);
+        }
+        
+        .promo-banner {
+            background: linear-gradient(135deg, var(--accent-color) 0%, #e8b4b4 100%);
+            color: var(--light-color);
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+            margin: 4rem 0;
+        }
+        
+        .promo-banner h2 {
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+        
+        .promo-banner p {
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+        
+        .btn-promo {
+            background: var(--light-color);
+            color: var(--accent-color);
+            padding: 1rem 2rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+        
+        .btn-promo:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h2>MAO</h2>
+                <span>Салон красоты</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Главная</a></li>
+                <li><a href="services.html" class="nav-link active">Услуги</a></li>
+                <li><a href="index.html#masters" class="nav-link">Мастера</a></li>
+                <li><a href="index.html#about" class="nav-link">О нас</a></li>
+                <li><a href="booking.html" class="nav-link booking-btn">Записаться</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Services Hero -->
+    <section class="services-hero">
+        <div class="container">
+            <h1 class="hero-title">Наши услуги</h1>
+            <p class="hero-description">Полный спектр услуг для вашей красоты и ухода</p>
+        </div>
+    </section>
+
+    <!-- Detailed Services -->
+    <section class="services-detailed">
+        <div class="container">
+            <!-- Hair Services -->
+            <div class="service-category">
+                <h2 class="category-title">Парикмахерские услуги</h2>
+                <div class="service-details-grid">
+                    <div class="service-detail-card">
+                        <div class="service-header">
+                            <div class="service-name">
+                                <h3>Женская стрижка</h3>
+                                <span class="service-duration">1-1.5 часа</span>
+                            </div>
+                            <div class="service-price">1500₽</div>
+                        </div>
+                        <p class="service-description">Профессиональная стрижка с учетом особенностей вашего типа лица и структуры волос</p>
+                        <div class="service-features">
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Консультация стилиста</li>
+                                <li><i class="fas fa-check"></i> Мытье головы и уход</li>
+                                <li><i class="fas fa-check"></i> Стрижка и укладка</li>
+                            </ul>
+                        </div>
+                        <button class="book-service-btn" onclick="location.href='booking.html?service=hair-cut'">Записаться</button>
+                    </div>
+                    
+                    <div class="service-detail-card">
+                        <div class="service-header">
+                            <div class="service-name">
+                                <h3>Сложное окрашивание</h3>
+                                <span class="service-duration">3-4 часа</span>
+                            </div>
+                            <div class="service-price">3500₽</div>
+                        </div>
+                        <p class="service-description">Мелирование, шатуш, балаяж, омбре и другие современные техники окрашивания</p>
+                        <div class="service-features">
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Подбор цвета</li>
+                                <li><i class="fas fa-check"></i> Профессиональные краски</li>
+                                <li><i class="fas fa-check"></i> Уход после окрашивания</li>
+                            </ul>
+                        </div>
+                        <button class="book-service-btn" onclick="location.href='booking.html?service=hair-color'">Записаться</button>
+                    </div>
+                    
+                    <div class="service-detail-card">
+                        <div class="service-header">
+                            <div class="service-name">
+                                <h3>Укладка и стайлинг</h3>
+                                <span class="service-duration">1 час</span>
+                            </div>
+                            <div class="service-price">1200₽</div>
+                        </div>
+                        <p class="service-description">Вечерние, свадебные и повседневные укладки любой сложности</p>
+                        <div class="service-features">
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Мытье и сушка</li>
+                                <li><i class="fas fa-check"></i> Укладка горячими инструментами</li>
+                                <li><i class="fas fa-check"></i> Фиксация лаком</li>
+                            </ul>
+                        </div>
+                        <button class="book-service-btn" onclick="location.href='booking.html'">Записаться</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nail Services -->
+            <div class="service-category">
+                <h2 class="category-title">Ногтевой сервис</h2>
+                <div class="service-details-grid">
+                    <div class="service-detail-card">
+                        <div class="service-header">
+                            <div class="service-name">
+                                <h3>Аппаратный маникюр</h3>
+                                <span class="service-duration">1.5 часа</span>
+                            </div>
+                            <div class="service-price">1200₽</div>
+                        </div>
+                        <p class="service-description">Безопасный и безболезненный уход за ногтями с помощью профессионального аппарата</p>
+                        <div class="service-features">
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Обработка кутикулы</li>
+                                <li><i class="fas fa-check"></i> Придание формы</li>
+                                <li><i class="fas fa-check"></i> Покрытие гель-лаком</li>
+                            </ul>
+                        </div>
+                        <button class="book-service-btn" onclick="location.href='booking.html?service=manicure'">Записаться</button>
+                    </div>
+                    
+                    <div class="service-detail-card">
+                        <div class="service-header">
+                            <div class="service-name">
+                                <h3>СПА педикюр</h3>
+                                <span class="service-duration">2 часа</span>
+                            </div>
+                            <div class="service-price">1800₽</div>
+                        </div>
+                        <p class="service-description">Расслабляющая процедура с ванночками, пилингами и массажем стоп</p>
+                        <div class="service-features">
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> СПА ванночка</li>
+                                <li><i class="fas fa-check"></i> Обработка стоп</li>
+                                <li><i class="fas fa-check"></i> Расслабляющий массаж</li>
+                            </ul>
+                        </div>
+                        <button class="book-service-btn" onclick="location.href='booking.html?service=pedicure'">Записаться</button>
+                    </div>
+                    
+                    <div class="service-detail-card">
+                        <div class="service-header">
+                            <div class="service-name">
+                                <h3>Дизайн ногтей</h3>
+                                <span class="service-duration">30-60 мин</span>
+                            </div>
+                            <div class="service-price">500-1500₽</div>
+                        </div>
+                        <p class="service-description">Художественный дизайн любой сложности: френч, стемпинг, роспись, инкрустация</p>
+                        <div class="service-features">
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Консультация по дизайну</li>
+                                <li><i class="fas fa-check"></i> Выбор материалов</li>
+                                <li><i class="fas fa-check"></i> Реализация дизайна</li>
+                            </ul>
+                        </div>
+                        <button class="book-service-btn" onclick="location.href='booking.html'">Записаться</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Promo Banner -->
+            <div class="promo-banner">
+                <h2>Специальное предложение</h2>
+                <p>При первой записи онлайн — скидка 15% на любую услугу</p>
+                <a href="booking.html" class="btn-promo">Записаться со скидкой</a>
+            </div>
+
+            <!-- Cosmetology Services -->
+            <div class="service-category">
+                <h2 class="category-title">Косметология</h2>
+                <div class="service-details-grid">
+                    <div class="service-detail-card">
+                        <div class="service-header">
+                            <div class="service-name">
+                                <h3>Чистка лица</h3>
+                                <span class="service-duration">1.5 часа</span>
+                            </div>
+                            <div class="service-price">2500₽</div>
+                        </div>
+                        <p class="service-description">Комплексная чистка лица с использованием профессиональной косметики и техник</p>
+                        <div class="service-features">
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Очищение и распаривание</li>
+                                <li><i class="fas fa-check"></i> Механическая чистка</li>
+                                <li><i class="fas fa-check"></i> Успокаивающая маска</li>
+                            </ul>
+                        </div>
+                        <button class="book-service-btn" onclick="location.href='booking.html?service=cosmetology'">Записаться</button>
+                    </div>
+                    
+                    <div class="service-detail-card">
+                        <div class="service-header">
+                            <div class="service-name">
+                                <h3>Уходовые программы</h3>
+                                <span class="service-duration">1.5-2 часа</span>
+                            </div>
+                            <div class="service-price">3000₽</div>
+                        </div>
+                        <p class="service-description">Индивидуальные программы ухода за кожей с учетом ее типа и потребностей</p>
+                        <div class="service-features">
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Диагностика кожи</li>
+                                <li><i class="fas fa-check"></i> Подбор программы</li>
+                                <li><i class="fas fa-check"></i> Профессиональные средства</li>
+                            </ul>
+                        </div>
+                        <button class="book-service-btn" onclick="location.href='booking.html'">Записаться</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Makeup Services -->
+            <div class="service-category">
+                <h2 class="category-title">Визаж</h2>
+                <div class="service-details-grid">
+                    <div class="service-detail-card">
+                        <div class="service-header">
+                            <div class="service-name">
+                                <h3>Свадебный макияж</h3>
+                                <span class="service-duration">1.5 часа</span>
+                            </div>
+                            <div class="service-price">2500₽</div>
+                        </div>
+                        <p class="service-description">Идеальный макияж для самого важного дня с предварительной консультацией</p>
+                        <div class="service-features">
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Пробный макияж</li>
+                                <li><i class="fas fa-check"></i> Стойкие материалы</li>
+                                <li><i class="fas fa-check"></i> Коррекция в день события</li>
+                            </ul>
+                        </div>
+                        <button class="book-service-btn" onclick="location.href='booking.html?service=makeup'">Записаться</button>
+                    </div>
+                    
+                    <div class="service-detail-card">
+                        <div class="service-header">
+                            <div class="service-name">
+                                <h3>Вечерний макияж</h3>
+                                <span class="service-duration">1 час</span>
+                            </div>
+                            <div class="service-price">2000₽</div>
+                        </div>
+                        <p class="service-description">Эффектный макияж для особого мероприятия, фотосессии или вечеринки</p>
+                        <div class="service-features">
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Консультация по образу</li>
+                                <li><i class="fas fa-check"></i> Профессиональная косметика</li>
+                                <li><i class="fas fa-check"></i> Стойкий результат</li>
+                            </ul>
+                        </div>
+                        <button class="book-service-btn" onclick="location.href='booking.html'">Записаться</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MAO</h3>
+                    <p>Салон красоты премиум-класса в Москве</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> ул. Тверская, 15</p>
+                    <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                    <p><i class="fas fa-clock"></i> Ежедневно 9:00-21:00</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Социальные сети</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

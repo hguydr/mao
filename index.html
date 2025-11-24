@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mao - Салон красоты премиум-класса</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h2>Mao</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Главная</a></li>
+                <li><a href="#services" class="nav-link">Услуги</a></li>
+                <li><a href="#masters" class="nav-link">Мастера</a></li>
+                <li><a href="#about" class="nav-link">О нас</a></li>
+                <li><a href="booking.html" class="nav-link booking-btn">Записаться</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title animate-fade-in">Mao</h1>
+            <p class="hero-subtitle animate-fade-in-delay">Салон красоты премиум-класса</p>
+            <p class="hero-description animate-fade-in-delay-2">Искусство быть неотразимой начинается здесь</p>
+            <a href="booking.html" class="cta-button animate-slide-up">Записаться онлайн</a>
+        </div>
+        <div class="hero-image">
+            <div class="floating-element element-1"></div>
+            <div class="floating-element element-2"></div>
+            <div class="floating-element element-3"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Наши услуги</h2>
+            <div class="services-grid">
+                <div class="service-card" data-service="hair">
+                    <div class="service-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3>Парикмахерские услуги</h3>
+                    <p>Стрижки, окрашивание, укладки, лечение волос</p>
+                    <span class="service-price">от 3500₽</span>
+                </div>
+                
+                <div class="service-card" data-service="nails">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3>Маникюр & Педикюр</h3>
+                    <p>Аппаратный маникюр, дизайн, покрытие гель-лаком</p>
+                    <span class="service-price">от 4000₽</span>
+                </div>
+                
+                <div class="service-card" data-service="cosmetology">
+                    <div class="service-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Косметология</h3>
+                    <p>Уходовые процедуры, чистка, омоложение</p>
+                    <span class="service-price">от 6500₽</span>
+                </div>
+                
+                <div class="service-card" data-service="makeup">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Визаж</h3>
+                    <p>Дневной, вечерний, свадебный макияж</p>
+                    <span class="service-price">от 8000₽</span>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="services.html" class="view-all-btn">Все услуги</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Masters Section -->
+    <section id="masters" class="masters">
+        <div class="container">
+            <h2 class="section-title">Наши мастера</h2>
+            <div class="masters-grid">
+                <div class="master-card">
+                    <div class="master-image">
+                        <img src="img/cosmetolog3.1.jpg" alt="Валя">
+                    </div>
+                    <h3>Валентина Максимовна</h3>
+                    <p class="master-specialty">Топ-стилист</p>
+                    <p class="master-experience">Опыт: 8 лет</p>
+                    <div class="master-skills">
+                        <span>Окрашивание</span>
+                        <span>Стрижки</span>
+                    </div>
+                </div>
+                
+                <div class="master-card">
+                    <div class="master-image">
+                        <img src="img/cosmetolog1.1.jpg" alt="Ирина">
+                    </div>
+                    <h3>Анастасия Игоревна</h3>
+                    <p class="master-specialty">Косметолог</p>
+                    <p class="master-experience">Опыт: 6 лет</p>
+                    <div class="master-skills">
+                        <span>Уходовые процедуры</span>
+                        <span>Чистка</span>
+                    </div>
+                </div>
+                
+                <div class="master-card">
+                    <div class="master-image">
+                        <img src="img/cosmetolog4.1.jpg" alt="Мария">
+                    </div>
+                    <h3>Мария Игоревна</h3>
+                    <p class="master-specialty">Мастер маникюра</p>
+                    <p class="master-experience">Опыт: 5 лет</p>
+                    <div class="master-skills">
+                        <span>Дизайн</span>
+                        <span>Аппаратный маникюр</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">О салоне Mao</h2>
+                    <p>Mao — это место, где искусство красоты встречается с инновационными технологиями. Мы создали пространство, где каждая женщина может почувствовать себя особенной.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-gem"></i>
+                            <span>Премиум-качество</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <span>Сертифицированные мастера</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <span>Индивидуальный подход</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Mao</h3>
+                    <p>Салон красоты премиум-класса в Москве</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> ул. Тверская, 15</p>
+                    <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                    <p><i class="fas fa-clock"></i> Ежедневно 9:00-21:00</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Социальные сети</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
